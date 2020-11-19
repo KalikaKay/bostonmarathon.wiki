@@ -21,6 +21,6 @@ AND Do the following:
 ***
 As an extension 
 1. Draw bar graphs (both male & female in different color) for each cluster for male and female, from the bar graphs, you can tell things as which cluster contains the most number of female (or male). 
-2. Draw bar graphs for runners in different ranges of age (dividing by 3 groups: 18-25, 26-40, 40-70 or so) for each cluster (in different colors), from the graph, you should be able to ansser which cluster contains the most young people, which cluster contains oldest people, etc. 
+2. Draw bar graphs for runners in different ranges of age (dividing by 3 groups: 18-25, 26-40, 40-70 or so) for each cluster (in different colors), from the graph, you should be able to answer which cluster contains the most young people, which cluster contains oldest people, etc. 
 
 
